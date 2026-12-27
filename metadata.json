@@ -1,0 +1,6 @@
+{
+  "name": "100+ Mini Games Hub",
+  "description": "All-in-one neon dark arcade hub featuring 100+ genuinely playable mini-games across Puzzle, Arcade, Racing, Sports, Casual, Strategy, Card, Reflex, Platformer, Adventure, and Educational categories with high scores, daily challenges, achievements, favorites, and leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
